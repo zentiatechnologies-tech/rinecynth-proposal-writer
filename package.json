@@ -1,0 +1,13 @@
+{
+  "name": "research-proposal-ai",
+  "version": "1.0.0",
+  "description": "AI-powered academic research proposal writer with real citation grounding",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "devDependencies": {
+    "vercel": "^33.0.0"
+  }
+}
